@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+config.local.json
+models/
+runs/
+test_artifacts/
+.ruff_cache/

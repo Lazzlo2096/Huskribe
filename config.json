@@ -1,0 +1,5 @@
+{
+  "python": ".venv/Scripts/python.exe",
+  "whisper_model": "models/large-v3",
+  "gigaam_models": "models/gigaam-v3"
+}
